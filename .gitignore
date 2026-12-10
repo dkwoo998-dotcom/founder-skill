@@ -3,3 +3,6 @@ __pycache__/
 *.pyc
 .venv/
 *.tmp
+
+# Business ideas and plans produced by the skills: never publish
+founder/
